@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://co2f4esdehur"]
+
+[ext_resource type="Texture2D" uid="uid://carldo6vnvoos" path="res://Textures/dirt_full_new.png" id="1_62w18"]
+
+[node name="World" type="Node2D" unique_id=1283903293]
+
+[node name="Background" type="Sprite2D" parent="." unique_id=160585615]
+texture_filter = 2
+texture_repeat = 2
+texture = ExtResource("1_62w18")
+region_enabled = true
+region_rect = Rect2(-4000, -4000, 4000, 4000)
