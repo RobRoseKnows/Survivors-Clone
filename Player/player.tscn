@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://dfvxf8b50pr3u"]
+
+[ext_resource type="Script" uid="uid://ca1femql4he46" path="res://Player/player.gd" id="1_4ntmi"]
+[ext_resource type="Texture2D" uid="uid://bmhndg3f5htc8" path="res://Textures/Player/player_sprite.png" id="1_l8h54"]
+
+[node name="Player" type="CharacterBody2D" unique_id=880019940]
+script = ExtResource("1_4ntmi")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=430607792]
+texture = ExtResource("1_l8h54")
+hframes = 2

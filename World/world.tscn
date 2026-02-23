@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://co2f4esdehur"]
 
 [ext_resource type="Texture2D" uid="uid://carldo6vnvoos" path="res://Textures/dirt_full_new.png" id="1_62w18"]
+[ext_resource type="PackedScene" uid="uid://dfvxf8b50pr3u" path="res://Player/player.tscn" id="2_8a836"]
 
 [node name="World" type="Node2D" unique_id=1283903293]
 
@@ -10,3 +11,5 @@ texture_repeat = 2
 texture = ExtResource("1_62w18")
 region_enabled = true
 region_rect = Rect2(-4000, -4000, 4000, 4000)
+
+[node name="Player" parent="." unique_id=880019940 instance=ExtResource("2_8a836")]
